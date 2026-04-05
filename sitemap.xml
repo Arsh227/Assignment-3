@@ -32,6 +32,26 @@
     </url>
     <url>
         <loc>
+            http://localhost:8000/products/iphone/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/products/airpods/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/products/airpod-max/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/products/apple-watch/
+        </loc>
+    </url>
+    <url>
+        <loc>
             http://localhost:8000/category/uncategorized/
         </loc>
     </url>
